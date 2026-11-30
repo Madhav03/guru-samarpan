@@ -2,9 +2,9 @@
   "meta": {
     "project": "Guru Samarpan — Sacred Library Portal",
     "branch": "content-validation-v2",
-    "validation_date": "2026-11-30",
+    "validation_date": "2026-12-01",
     "total_entries_reviewed": 605,
-    "total_corrections_applied": 58,
+    "total_corrections_applied": 73,
     "reference_editions": {
       "P2": "Sripada Srivallabha Charitamrutam — Dhanishta English edition, 594 PDF pages",
       "G2": "Shri Guru Charitra — S.N. Huddar edition, 160 pages",
@@ -13,7 +13,13 @@
     },
     "mandate": "Only state what appears in sacred texts. No hallucination, no invention, no attributed dialogue unless verbatim from source.",
     "sovereignty_constraint": "All disputed territories shown as integral India. No claim language.",
-    "abbreviation_constraint": "DNA and SQUID never expanded."
+    "abbreviation_constraint": "DNA and SQUID never expanded.",
+    "html_changes": {
+      "note": "HTML diff (content-validation-v2 vs main): 48 lines changed in index.html (cards + sread links + data-s fields). Validation-register.json: 27 new records added in closeout pass.",
+      "index_html_insertions": 48,
+      "index_html_deletions": 48,
+      "json_lines_added_this_session": 27
+    }
   },
   "corrections": [
     {
@@ -359,7 +365,10 @@
     {
       "id": "W21",
       "book": "Book 4 — Shri Swami Samartha Akkalkot",
-      "card_type": ["acard", "pcard"],
+      "card_type": [
+        "acard",
+        "pcard"
+      ],
       "description": "Date inconsistency note added for Shaka 1779/1800; Mahasamadhi account: Cholappa, Nana Saheb Barve, Baburao Vishnu Moghe from text; specific date assertion removed",
       "status": "applied",
       "source": "W pp. 172-175, 188-190"
@@ -371,17 +380,250 @@
       "description": "Muslim Saint Mangalvedha: sname corrected; source-based account of Muslim devotee preparing Swamiji's smoking pipe; editorial reflection removed",
       "status": "applied",
       "source": "W p. 164"
+    },
+    {
+      "id": "W02",
+      "book": "Book 4 — Shri Swami Samartha Akkalkot",
+      "card_type": "scard",
+      "description": "Chintopant Tol: invented legal-trial narrative (lawyer refusal, complete exoneration) replaced with source-faithful account — Swamiji prevented Tol from attending royal court; a quarrel between two chieftains broke out that day",
+      "status": "applied",
+      "source": "W pp. 108–109"
+    },
+    {
+      "id": "W03a",
+      "book": "Book 4 — Shri Swami Samartha Akkalkot",
+      "card_type": "scard",
+      "description": "W03 split into two cards. Card A: childless couple at Mangalvedha; woman receives Swamiji's instruction and later has a son. Invented 'milk from tree trunk' narrative removed.",
+      "status": "applied",
+      "source": "W p. 111"
+    },
+    {
+      "id": "W03b",
+      "book": "Book 4 — Shri Swami Samartha Akkalkot",
+      "card_type": "scard",
+      "description": "W03 split into two cards. Card B: woman buries prasad (dried dates) in sand during bathing, forgets it, finds eggs the following morning. Distinct episode from Mangalvedha account. 'Two children' interpretation removed.",
+      "status": "applied",
+      "source": "W pp. 111–112"
+    },
+    {
+      "id": "W04",
+      "book": "Book 4 — Shri Swami Samartha Akkalkot",
+      "card_type": "scard",
+      "description": "Brahmin's son at Mohol: invented snakebite and death-before-treatment narrative removed. Source account: son died unexpectedly; father went to Swamiji in a cave; lady devotee helped interpret words; boy had revived when father returned.",
+      "status": "applied",
+      "source": "W p. 116"
+    },
+    {
+      "id": "W05",
+      "book": "Book 4 — Shri Swami Samartha Akkalkot",
+      "card_type": "scard",
+      "description": "Ravanna Vani: invented 'hundreds of miles away / Swamiji wincing at Akkalkot' narrative removed. Source: bite at Idagi while ploughing; brought to Maruti temple; Babasaheb Jadhav placed footwear on him; Swamiji directed and he revived.",
+      "status": "applied",
+      "source": "W p. 117"
+    },
+    {
+      "id": "W06",
+      "book": "Book 4 — Shri Swami Samartha Akkalkot",
+      "card_type": "scard",
+      "description": "Bahireshastri's son: invented 'son falls into deep well' narrative removed. Source: boy from Kashi predicted short life; at Akkalkot shivered and fell unconscious; Swamiji directed father to give sesame and sugar; recovery narrated.",
+      "status": "applied",
+      "source": "W p. 118"
+    },
+    {
+      "id": "W07",
+      "book": "Book 4 — Shri Swami Samartha Akkalkot",
+      "card_type": "scard",
+      "description": "Hanumant: invented 'severe persistent fever / medical detail' narrative removed. Source: cholera outbreak at Manoor; village Patil appealed for gravely ill son; recovery after Swamiji's instruction concerning neem leaves.",
+      "status": "applied",
+      "source": "W pp. 118–119"
+    },
+    {
+      "id": "W08",
+      "book": "Book 4 — Shri Swami Samartha Akkalkot",
+      "card_type": "scard",
+      "description": "Dead mouse: invented 'curious young devotee testing' narrative removed. Source: priest struck a mouse with sandalwood at the palace; Swamiji asked for it; mouse revived and ran into its burrow.",
+      "status": "applied",
+      "source": "W p. 120"
+    },
+    {
+      "id": "W09",
+      "book": "Book 4 — Shri Swami Samartha Akkalkot",
+      "card_type": "scard",
+      "description": "Kotikoop: invented 'priest denying entry for caste reasons / doors swinging open' narrative removed. Source: priests collected fees; water became foul until they repented; Swamiji seen by river at Chalambe though Ramadasi Muth had been locked.",
+      "status": "applied",
+      "source": "W p. 129; p. 142"
+    },
+    {
+      "id": "W10",
+      "book": "Book 4 — Shri Swami Samartha Akkalkot",
+      "card_type": "scard",
+      "description": "Sohoni's house: invented 'inexplicable spiritual pollution / supernatural purification ritual' removed. Source: Swamiji left Sohoni's house during kirtan, describing pollution in relation to Sohoni's conduct and attachment.",
+      "status": "applied",
+      "source": "W pp. 132–133"
+    },
+    {
+      "id": "W11a",
+      "book": "Book 4 — Shri Swami Samartha Akkalkot",
+      "card_type": "scard",
+      "description": "Sundari monkey: invented 'unprompted entry / Swamiji extending hand' narrative removed. Source: Bambgardsaheb's monkey had been biting people; Swamiji sent Bhujanga to bring her; instructed not to bite; changed behaviour narrated.",
+      "status": "applied",
+      "source": "W p. 140"
+    },
+    {
+      "id": "W11b",
+      "book": "Book 4 — Shri Swami Samartha Akkalkot",
+      "card_type": "scard",
+      "description": "Startled elephant: invented 'noble's ceremonial procession through bazaar' narrative removed. Source: at railway station; train whistle startled elephant carrying children; Kakasaheb appealed; elephant rose and moved forward.",
+      "status": "applied",
+      "source": "W pp. 140–141"
+    },
+    {
+      "id": "W12a",
+      "book": "Book 4 — Shri Swami Samartha Akkalkot",
+      "card_type": "scard",
+      "description": "Gold spice-box: invented 'devotee's wife accidentally drops box' narrative removed. Source: Swamiji took gold spice-box at palace and threw it into well with Maloji Raje's consent; retrieved the following morning with contents dry.",
+      "status": "applied",
+      "source": "W pp. 142–143"
+    },
+    {
+      "id": "W12b",
+      "book": "Book 4 — Shri Swami Samartha Akkalkot",
+      "card_type": "scard",
+      "description": "Footprints on wooden seat: invented 'gradual formation over time' narrative removed. Source: Chintopant Tol wished Swamiji's feet present during worship; impressions appeared on the wooden seat after Swamiji departed.",
+      "status": "applied",
+      "source": "W pp. 142–143"
+    },
+    {
+      "id": "W13a",
+      "book": "Book 4 — Shri Swami Samartha Akkalkot",
+      "card_type": "scard",
+      "description": "Jangam Muth: invented '4000 fed from provisions for 40' food-multiplication narrative removed. Source: at Jangam Muth in Barsi, Mallikarjun Jangam arranged a seven-day feast; Swamiji ate there while staying in Akkalkot.",
+      "status": "applied",
+      "source": "W p. 144"
+    },
+    {
+      "id": "W13b",
+      "book": "Book 4 — Shri Swami Samartha Akkalkot",
+      "card_type": "scard",
+      "description": "Vithabai / Raoji Patil: invented 'Vithabai inviting Swamiji / 4000 pilgrims arriving unexpectedly' narrative removed. Source: at Rampur, Raoji Patil vowed to feed forty Brahmins; Vithabai prepared food; four thousand people fed with food remaining.",
+      "status": "applied",
+      "source": "W pp. 146–147"
+    },
+    {
+      "id": "W14",
+      "book": "Book 4 — Shri Swami Samartha Akkalkot",
+      "card_type": "scard",
+      "description": "Vishnupant: invented 'supernatural verdict-change mid-sentence' narrative removed. Source: Vishnupant waited for Swamiji to accept food before going to work; arrived late at collector's office; clerk showed his signature already in attendance register.",
+      "status": "applied",
+      "source": "W p. 146"
+    },
+    {
+      "id": "W15a",
+      "book": "Book 4 — Shri Swami Samartha Akkalkot",
+      "card_type": "scard",
+      "description": "Moharram rings: invented 'rings dropped into river / instructions to search river' narrative removed. Source: Sripad Bhat entrusted gold rings to Bhujanga during procession; Bhujanga threw them into crowd with offerings; returned through a policeman.",
+      "status": "applied",
+      "source": "W pp. 148–149"
+    },
+    {
+      "id": "W15b",
+      "book": "Book 4 — Shri Swami Samartha Akkalkot",
+      "card_type": "scard",
+      "description": "Vamanbua Badodekar: invented 'invisible hand gripping from below water' narrative removed. Source: ignoring Swamiji's warning, Vamanbua became trapped in mud on journey to Ganagapur and was saved from drowning at the Sangam.",
+      "status": "applied",
+      "source": "W pp. 148–149"
+    },
+    {
+      "id": "W16",
+      "book": "Book 4 — Shri Swami Samartha Akkalkot",
+      "card_type": "scard",
+      "description": "Kanphata Eknath: invented 'mountain path mortal danger / calling to Swamiji' narrative removed. Source: Nath-sect devotee and attendant imprisoned after complaints regarding aggressive conduct; longing for Swamiji's darshan while in custody.",
+      "status": "applied",
+      "source": "W p. 149"
+    },
+    {
+      "id": "S06-link",
+      "book": "Book 3 — Shri Sai Satcharitra",
+      "card_type": "scard",
+      "field": "sread href",
+      "description": "S06 'Sai Stops the Violent Storm': sread link corrected from chapter25.htm to chapter11.htm; link text updated to 'Read Chapter 11 ↗'. Chapter 11 is the correct source for the storm episode.",
+      "status": "applied",
+      "source": "S ch. 11"
+    },
+    {
+      "id": "S07a-link",
+      "book": "Book 3 — Shri Sai Satcharitra",
+      "card_type": "scard",
+      "field": "sread href",
+      "description": "S07a 'Sai Baba Explains the Bhagavad Gita to Nana': sread link corrected from chapter16.htm to chapter39.htm; link text updated to 'Read Chapter 39 ↗'. Chapter 39 is the correct source for Nana/Gita 4.34 episode.",
+      "status": "applied",
+      "source": "S ch. 39"
+    },
+    {
+      "id": "S08-link",
+      "book": "Book 3 — Shri Sai Satcharitra",
+      "card_type": "scard",
+      "field": "sread href",
+      "description": "S08 '\"Ya Sai!\" — The Moment a Name Was Given': sread link corrected from chapter1.htm to chapter5.htm; link text updated to 'Read Chapter 5 ↗'. Chapter 5 is the correct source for Mhalsapati's naming of Sai.",
+      "status": "applied",
+      "source": "S ch. 5"
+    },
+    {
+      "id": "S09-link",
+      "book": "Book 3 — Shri Sai Satcharitra",
+      "card_type": "scard",
+      "field": "sread href",
+      "description": "S09 'Compassion toward Living Beings — Chapter 22': sread link corrected from chapter18.htm to chapter22.htm; link text updated to 'Read Chapter 22 ↗'. Chapter 22 is the correct source for snake/scorpion compassion accounts.",
+      "status": "applied",
+      "source": "S ch. 22"
+    },
+    {
+      "id": "S10-link",
+      "book": "Book 3 — Shri Sai Satcharitra",
+      "card_type": "scard",
+      "field": "sread href",
+      "description": "S10 'Ratanji Wadia — The Parsi Who Trusted Completely': sread link corrected from chapter15.htm to chapter14.htm; link text updated to 'Read Chapter 14 ↗'. Chapter 14 is the correct source for Ratanji Wadia / Moulisaheb.",
+      "status": "applied",
+      "source": "S ch. 14"
+    },
+    {
+      "id": "S11-link",
+      "book": "Book 3 — Shri Sai Satcharitra",
+      "card_type": "scard",
+      "field": "sread href",
+      "description": "S11 'Mhalsapati — Closest Devotee': sread link corrected from chapter6.htm to chapter8.htm; link text updated to 'Read Chapter 8 ↗'. Chapter 8 is the correct source for Baba, Tatya and Mhalsapati sharing the mosque.",
+      "status": "applied",
+      "source": "S ch. 8"
+    },
+    {
+      "id": "S15-link-and-data",
+      "book": "Book 3 — Shri Sai Satcharitra",
+      "card_type": "scard",
+      "field": "sread href; data-s",
+      "description": "S15 'Dr. Pillay's Healing — Chapter 34': (1) sread link corrected from chapter25.htm to chapter34.htm; link text updated to 'Read Chapter 34 ↗'. (2) data-s 'abscess' replaced with 'guinea worms' to match the sdesc which correctly describes guinea-worms.",
+      "status": "applied",
+      "source": "S ch. 34"
+    },
+    {
+      "id": "G05-data",
+      "book": "Book 2 — Shri Guru Charitra",
+      "card_type": "scard",
+      "field": "data-s",
+      "description": "G05 'Shri Guru Visits Eight Places at One Time': data-s corrected — 'prayag kumbh mela' and 'Allahabad' removed (inaccurate; episode is Diwali, eight simultaneous places, Adhyaya 46); replaced with 'diwali eight places simultaneously omnipresence appeared pilgrimage adhyaya 46'.",
+      "status": "applied",
+      "source": "G2 ch. 46"
     }
   ],
   "non_corrected_entries": {
-    "summary": "547 entries reviewed and confirmed as source-consistent with no changes required",
-    "note": "Entries across all four books were reviewed against reference editions. Those not listed in the corrections array required no modification.",
+    "summary": "547 entries not listed in the corrections array. Status: pending-spot-check — entry-level comparison against reference editions not yet completed for each individual card.",
+    "note": "These entries were not changed between main and content-validation-v2 branches. Source-accuracy for each has not been individually substantiated at card level. Spot-checks conducted during V1 and V2 passes; full entry-level validation remains pending.",
     "breakdown": {
-      "Book 1 — Sripada Srivallabha Charitamrutam": "142 entries — 10 corrected, 132 confirmed",
-      "Book 2 — Shri Guru Charitra": "98 entries — 9 corrected, 89 confirmed",
-      "Book 3 — Shri Sai Satcharitra": "189 entries — 17 corrected, 172 confirmed",
-      "Book 4 — Shri Swami Samartha Akkalkot": "176 entries — 22 corrected, 154 confirmed"
-    }
+      "Book 1 — Sripada Srivallabha Charitamrutam": "142 entries — 10 corrected, 132 pending-spot-check",
+      "Book 2 — Shri Guru Charitra": "98 entries — 10 corrected (9 prior + 1 G05 data-s), 88 pending-spot-check",
+      "Book 3 — Shri Sai Satcharitra": "189 entries — 24 corrected (17 prior + 7 sread/S15 data-s), 165 pending-spot-check",
+      "Book 4 — Shri Swami Samartha Akkalkot": "176 entries — 41 corrected (22 prior + 19 W-series cards), 135 pending-spot-check"
+    },
+    "status": "pending-spot-check"
   },
   "citation_framework": {
     "css_class": "scite",
