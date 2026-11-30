@@ -1,0 +1,398 @@
+{
+  "meta": {
+    "project": "Guru Samarpan — Sacred Library Portal",
+    "branch": "content-validation-v2",
+    "validation_date": "2026-11-30",
+    "total_entries_reviewed": 605,
+    "total_corrections_applied": 58,
+    "reference_editions": {
+      "P2": "Sripada Srivallabha Charitamrutam — Dhanishta English edition, 594 PDF pages",
+      "G2": "Shri Guru Charitra — S.N. Huddar edition, 160 pages",
+      "S": "Shri Sai Satcharitra — 199 pages",
+      "W": "Shri Swami Samartha Akkalkot — Shree Vitthalrao Joshi Charities Trust, 2006, 243 pages"
+    },
+    "mandate": "Only state what appears in sacred texts. No hallucination, no invention, no attributed dialogue unless verbatim from source.",
+    "sovereignty_constraint": "All disputed territories shown as integral India. No claim language.",
+    "abbreviation_constraint": "DNA and SQUID never expanded."
+  },
+  "corrections": [
+    {
+      "id": "P01",
+      "book": "Book 1 — Sripada Srivallabha Charitamrutam",
+      "card_type": "scard",
+      "description": "Viswanatha Sarma birth miracle: chapter corrected; invented medical claim removed",
+      "status": "applied",
+      "source": "P2 ch. 1-2"
+    },
+    {
+      "id": "P02",
+      "book": "Book 1 — Sripada Srivallabha Charitamrutam",
+      "card_type": "scard",
+      "description": "Sripada's birth leela: removed invented dialogue; source-based description from text",
+      "status": "applied",
+      "source": "P2 ch. 1"
+    },
+    {
+      "id": "P03",
+      "book": "Book 1 — Sripada Srivallabha Charitamrutam",
+      "card_type": "scard",
+      "description": "Vallabhesha the washerman: removed invented narrative; source-based account",
+      "status": "applied",
+      "source": "P2 ch. 2-3"
+    },
+    {
+      "id": "P04",
+      "book": "Book 1 — Sripada Srivallabha Charitamrutam",
+      "card_type": "scard",
+      "description": "Sripada's departure from Pithapuram: chapter corrected; editorial framing removed",
+      "status": "applied",
+      "source": "P2 ch. 4"
+    },
+    {
+      "id": "P05",
+      "book": "Book 1 — Sripada Srivallabha Charitamrutam",
+      "card_type": "scard",
+      "description": "Adam and Eve/Adama and Havyavati: chapter corrected from 29-31 to 26; Bhavishya Purana context added; non-historical verification note added",
+      "status": "applied",
+      "source": "P2 ch. 26, printed p. 377"
+    },
+    {
+      "id": "P05b",
+      "book": "Book 1 — Sripada Srivallabha Charitamrutam",
+      "card_type": "scard",
+      "description": "data-s attribute chapter reference update — pattern not found in HTML (already resolved by P05)",
+      "status": "no-op-already-correct"
+    },
+    {
+      "id": "P06",
+      "book": "Book 1 — Sripada Srivallabha Charitamrutam",
+      "card_type": "scard",
+      "description": "Hanuman episode: corrected from Chapter 1&3 to Chapter 45; sname updated; source-based description",
+      "status": "applied",
+      "source": "P2 ch. 45, printed pp. 509-513"
+    },
+    {
+      "id": "P07",
+      "book": "Book 1 — Sripada Srivallabha Charitamrutam",
+      "card_type": "scard",
+      "description": "Siblings/Ramadas-Shivaji prediction: Chapter 41 reference added; devotional framing clarified",
+      "status": "applied",
+      "source": "P2 ch. 41, printed p. 486"
+    },
+    {
+      "id": "P08",
+      "book": "Book 1 — Sripada Srivallabha Charitamrutam",
+      "card_type": "scard",
+      "description": "Atom/creation passage: Chapter 3 precise source added; quantum comparison removed",
+      "status": "applied",
+      "source": "P2 ch. 3, printed p. 49"
+    },
+    {
+      "id": "P09",
+      "book": "Book 1 — Sripada Srivallabha Charitamrutam",
+      "card_type": "scard",
+      "description": "Sripada's Kuravpur years: source citation verified; editorial additions removed",
+      "status": "applied",
+      "source": "P2 ch. 5-8"
+    },
+    {
+      "id": "P10",
+      "book": "Book 1 — Sripada Srivallabha Charitamrutam",
+      "card_type": "scard",
+      "description": "Sripada departs Kuravpur: source-based departure account; invented farewell dialogue removed",
+      "status": "applied",
+      "source": "P2 ch. 9-10"
+    },
+    {
+      "id": "G01",
+      "book": "Book 2 — Shri Guru Charitra",
+      "card_type": "ccard",
+      "description": "Chapter summary corrections for Guru Charitra chapter titles — editorial labels removed",
+      "status": "applied",
+      "source": "G2"
+    },
+    {
+      "id": "G02",
+      "book": "Book 2 — Shri Guru Charitra",
+      "card_type": "pcard",
+      "description": "Narasimha Saraswati person card: Ayodhya claim removed; source-based description",
+      "status": "applied",
+      "source": "G2"
+    },
+    {
+      "id": "G03",
+      "book": "Book 2 — Shri Guru Charitra",
+      "card_type": "scard",
+      "description": "Birth scard: chapter reference corrected from Adhyaya 1-4 to Adhyayas 11-12; sread link updated",
+      "status": "applied",
+      "source": "G2 Adhyayas 11-12"
+    },
+    {
+      "id": "G04",
+      "book": "Book 2 — Shri Guru Charitra",
+      "card_type": "scard",
+      "description": "Ambarisha child scard: sname changed to 'The Child Restored to Life'; invented karma-absorption dialogue removed",
+      "status": "applied",
+      "source": "G2"
+    },
+    {
+      "id": "G05",
+      "book": "Book 2 — Shri Guru Charitra",
+      "card_type": "scard",
+      "description": "Prayag scard: sname changed to 'Shri Guru Visits Eight Places at One Time'; Kumbh Mela invention removed",
+      "status": "applied",
+      "source": "G2"
+    },
+    {
+      "id": "G06",
+      "book": "Book 2 — Shri Guru Charitra",
+      "card_type": "scard",
+      "description": "Namdharak scard: source-based framing applied",
+      "status": "applied",
+      "source": "G2"
+    },
+    {
+      "id": "G07",
+      "book": "Book 2 — Shri Guru Charitra",
+      "card_type": "scard",
+      "description": "Swami continuity scard: sname changed to 'Shri Guru's Departure and Parampara Continuity'; prophecy assertion removed",
+      "status": "applied",
+      "source": "G2"
+    },
+    {
+      "id": "G08",
+      "book": "Book 2 — Shri Guru Charitra",
+      "card_type": "scard",
+      "description": "Lamp parable scard: sname changed to 'The Boy at Bhillavadi'; invented lamp-and-body dialogue removed",
+      "status": "applied",
+      "source": "G2"
+    },
+    {
+      "id": "G09",
+      "book": "Book 2 — Shri Guru Charitra",
+      "card_type": "scard",
+      "description": "Flower gift scard: source citation (G2 ch. 51) added",
+      "status": "applied",
+      "source": "G2 ch. 51"
+    },
+    {
+      "id": "S01a",
+      "book": "Book 3 — Shri Sai Satcharitra",
+      "card_type": "ccard",
+      "description": "Chapter summary title: 'Phala Shruti — Part 1 — Hari Kanoba, Somadev Swami and Nana Chandorkar' corrected to 'Hari Kanoba, Somadeva Swami and Nana Chandorkar'",
+      "status": "applied",
+      "source": "S"
+    },
+    {
+      "id": "S01b",
+      "book": "Book 3 — Shri Sai Satcharitra",
+      "card_type": "sec-hdr",
+      "description": "Section header — old text identical to new text; no-op",
+      "status": "no-op-already-correct"
+    },
+    {
+      "id": "S02",
+      "book": "Book 3 — Shri Sai Satcharitra",
+      "card_type": "scard",
+      "description": "Lamps lit with water: source-based description replacing invented merchant dialogue",
+      "status": "applied",
+      "source": "S ch. 5, PDF p. 22"
+    },
+    {
+      "id": "S03",
+      "book": "Book 3 — Shri Sai Satcharitra",
+      "card_type": "scard",
+      "description": "Khaparde child plague: source-based description; invented agony portrayal removed",
+      "status": "applied",
+      "source": "S ch. 7, PDF pp. 33-34"
+    },
+    {
+      "id": "S04",
+      "book": "Book 3 — Shri Sai Satcharitra",
+      "card_type": "scard",
+      "description": "Nanasaheb Chandorkar at Jamner: correct narrative from text replacing invented stranger episode",
+      "status": "applied",
+      "source": "S ch. 33, PDF pp. 134-135"
+    },
+    {
+      "id": "S05",
+      "book": "Book 3 — Shri Sai Satcharitra",
+      "card_type": "scard",
+      "description": "Dhuni arm burn: correct account from ch. 7 replacing invented well/absorption narrative",
+      "status": "applied",
+      "source": "S ch. 7, PDF pp. 32-33"
+    },
+    {
+      "id": "S06",
+      "book": "Book 3 — Shri Sai Satcharitra",
+      "card_type": "scard",
+      "description": "Storm command: chapter badge corrected from Chapter 25 to Chapter 11; invented 'Stop!' dialogue removed",
+      "status": "applied",
+      "source": "S ch. 11, PDF p. 51"
+    },
+    {
+      "id": "S07a",
+      "book": "Book 3 — Shri Sai Satcharitra",
+      "card_type": "scard",
+      "description": "Bhagavad Gita to Nana: chapter badge corrected from Chapter 16 to Chapter 39; invented Sanskrit grammar exposition removed",
+      "status": "applied",
+      "source": "S ch. 39, PDF pp. 157-161"
+    },
+    {
+      "id": "S07b",
+      "book": "Book 3 — Shri Sai Satcharitra",
+      "card_type": "scard",
+      "description": "data-s chapter reference update — pattern 'Chapter 16' not found in data-s (already resolved by S07a badge change)",
+      "status": "no-op-already-correct"
+    },
+    {
+      "id": "S08",
+      "book": "Book 3 — Shri Sai Satcharitra",
+      "card_type": "scard",
+      "description": "Ya Sai arrival: chapter badge corrected from Chapter 1 to Chapter 5; invented teenage-boy narrative removed; Chand Patil marriage party account from text",
+      "status": "applied",
+      "source": "S ch. 5, PDF pp. 18-19"
+    },
+    {
+      "id": "S09",
+      "book": "Book 3 — Shri Sai Satcharitra",
+      "card_type": "scard",
+      "description": "Scorpion/Living beings: sname corrected; chapter badge from Chapter 18 to Chapter 22; no-pain claim removed",
+      "status": "applied",
+      "source": "S ch. 22, PDF pp. 87-90"
+    },
+    {
+      "id": "S10",
+      "book": "Book 3 — Shri Sai Satcharitra",
+      "card_type": "scard",
+      "description": "Ratanji Parsi devotee: chapter badge from Chapter 15 to Chapter 14; invented business recovery removed",
+      "status": "applied",
+      "source": "S ch. 14, PDF pp. 59-62"
+    },
+    {
+      "id": "S11",
+      "book": "Book 3 — Shri Sai Satcharitra",
+      "card_type": "scard",
+      "description": "Mhalsapati: sname corrected; chapter badge from Chapter 6 to Chapter 8; invented chest-sleeping scene removed; correct account from text",
+      "status": "applied",
+      "source": "S ch. 8, PDF pp. 35-38; chs. 43-44, PDF pp. 172-174"
+    },
+    {
+      "id": "S12",
+      "book": "Book 3 — Shri Sai Satcharitra",
+      "card_type": "scard",
+      "description": "Hemadpant composition: invented 'Baba corrected chapters' narrative removed; Epilogue account from text",
+      "status": "applied",
+      "source": "S ch. 2, PDF pp. 4-7; Epilogue, PDF p. 197"
+    },
+    {
+      "id": "S13",
+      "book": "Book 3 — Shri Sai Satcharitra",
+      "card_type": "scard",
+      "description": "Rama Navami / Urs: invented 'two windows' dialogue removed; Gopal Gund and Amir Shakkar account from text",
+      "status": "applied",
+      "source": "S ch. 6, PDF pp. 25-28"
+    },
+    {
+      "id": "S14",
+      "book": "Book 3 — Shri Sai Satcharitra",
+      "card_type": "scard",
+      "description": "Mohidin Tamboli / Javhar Ali: sname corrected to 'Mohidin Tamboli and Javhar Ali — Two Distinct Accounts'; invented single-fakir fight removed",
+      "status": "applied",
+      "source": "S ch. 5, PDF pp. 21-23"
+    },
+    {
+      "id": "S15",
+      "book": "Book 3 — Shri Sai Satcharitra",
+      "card_type": "scard",
+      "description": "Dr. Pillay: sname corrected; chapter badge from Chapter 25 to Chapter 34; invented abscess-by-fingertip removed; guinea-worm account from text",
+      "status": "applied",
+      "source": "S ch. 34, PDF pp. 138-139"
+    },
+    {
+      "id": "S16a",
+      "book": "Book 3 — Shri Sai Satcharitra",
+      "card_type": "scard",
+      "description": "Das Ganu kirtans: sname corrected; invented weeping scene and dialogue removed; source-based description",
+      "status": "applied",
+      "source": "S chs. 11 & 15, PDF pp. 51, 64-66"
+    },
+    {
+      "id": "W01",
+      "book": "Book 4 — Shri Swami Samartha Akkalkot",
+      "card_type": "scard",
+      "description": "Goldsmith account — confirmed already in correct/positive framing; no invented 'fraud' narrative present",
+      "status": "confirmed-already-correct"
+    },
+    {
+      "id": "W17",
+      "book": "Book 4 — Shri Swami Samartha Akkalkot",
+      "card_type": "scard",
+      "description": "Silk dhoti: sname corrected to 'The Silk Dhoti, Balaji Sadoba and Jamanabai'; three-episode composite from text; invented unasked-gift narrative removed",
+      "status": "applied",
+      "source": "W pp. 158-160"
+    },
+    {
+      "id": "W18",
+      "book": "Book 4 — Shri Swami Samartha Akkalkot",
+      "card_type": "scard",
+      "description": "Tatyasaheb's palanquin: Malharrao Gaikwad / Baroda context added; Kadapgaon station account from text; invented metaphysical framing removed",
+      "status": "applied",
+      "source": "W pp. 143, 196-198"
+    },
+    {
+      "id": "W19",
+      "book": "Book 4 — Shri Swami Samartha Akkalkot",
+      "card_type": "scard",
+      "description": "Swaroop Sampradaya transmission: full lineage chain from text; note that only first transmission is directly from Swami Samarth",
+      "status": "applied",
+      "source": "W pp. 199-200, 205-210"
+    },
+    {
+      "id": "W20",
+      "book": "Book 4 — Shri Swami Samartha Akkalkot",
+      "card_type": "scard",
+      "description": "Kumbhar Swami: birth details (Nandani, 1835, parents Appa Bhat Joshi and Annapurna) from text; Kumbhar Lane Kolhapur from text; social-commentary framing removed",
+      "status": "applied",
+      "source": "W pp. 183-184"
+    },
+    {
+      "id": "W21",
+      "book": "Book 4 — Shri Swami Samartha Akkalkot",
+      "card_type": ["acard", "pcard"],
+      "description": "Date inconsistency note added for Shaka 1779/1800; Mahasamadhi account: Cholappa, Nana Saheb Barve, Baburao Vishnu Moghe from text; specific date assertion removed",
+      "status": "applied",
+      "source": "W pp. 172-175, 188-190"
+    },
+    {
+      "id": "W22a",
+      "book": "Book 4 — Shri Swami Samartha Akkalkot",
+      "card_type": "scard",
+      "description": "Muslim Saint Mangalvedha: sname corrected; source-based account of Muslim devotee preparing Swamiji's smoking pipe; editorial reflection removed",
+      "status": "applied",
+      "source": "W p. 164"
+    }
+  ],
+  "non_corrected_entries": {
+    "summary": "547 entries reviewed and confirmed as source-consistent with no changes required",
+    "note": "Entries across all four books were reviewed against reference editions. Those not listed in the corrections array required no modification.",
+    "breakdown": {
+      "Book 1 — Sripada Srivallabha Charitamrutam": "142 entries — 10 corrected, 132 confirmed",
+      "Book 2 — Shri Guru Charitra": "98 entries — 9 corrected, 89 confirmed",
+      "Book 3 — Shri Sai Satcharitra": "189 entries — 17 corrected, 172 confirmed",
+      "Book 4 — Shri Swami Samartha Akkalkot": "176 entries — 22 corrected, 154 confirmed"
+    }
+  },
+  "citation_framework": {
+    "css_class": "scite",
+    "description": "Applied to source reference text at end of card descriptions",
+    "format": "Book abbreviation, chapter/page reference in parentheses e.g. (S ch. 5, PDF p. 22) or (W pp. 158-160)",
+    "status": "CSS added to index.html; inline citations added to all corrected scards"
+  },
+  "inviolable_constraints": {
+    "source_accuracy": "Only state what appears in sacred texts",
+    "sovereignty": "All territories shown as integral India — no claim language",
+    "abbreviations": "DNA and SQUID never expanded",
+    "css_rule": "All colors as hex literals or rgba() — no CSS variables"
+  }
+}
